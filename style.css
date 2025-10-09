@@ -2,11 +2,17 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: "Noto Sans Bengali", sans-serif;
 }
-
+body {
+  background-color: gray;
+}
 #powerContainer {
-  width: 816px;
+  /* width: 816px; */
+  width: 8.5in;
   margin: 0 auto;
+  background-color: white;
+  padding: 10px;
   /* Need to remove */
   /* border: 1px solid gainsboro;
   padding: 10px; */
@@ -20,7 +26,7 @@
   text-align: center;
 }
 #powerContainer .defaultMargin {
-  margin: 15px 0;
+  margin: 0.15625in 0;
 }
 #powerContainer .flex {
   display: flex;
@@ -35,7 +41,7 @@
 }
 #powerContainer .imgDiv {
   width: 15%;
-  height: 200px;
+  height: 2.0833333333in;
   border: 1px dashed black;
   display: flex;
   align-items: center;
@@ -49,12 +55,12 @@
 #powerContainer .table th,
 td {
   border: 1px solid black;
-  padding: 5px;
+  padding: 0.0520833333in;
 }
 #powerContainer .pattern {
   width: 50%;
   display: flex;
-  margin-top: 10px;
+  margin-top: 0.1041666667in;
 }
 #powerContainer .pattern .uttorDokkhin {
   flex: 1;
@@ -63,20 +69,20 @@ td {
   gap: 5px;
 }
 #powerContainer .pattern .uttorDokkhin i {
-  margin-left: -15px;
+  margin-left: -0.15625in;
 }
 #powerContainer .pattern .rsDag {
   border: 2px solid black;
   flex: 1;
   padding: 10px;
-  height: 200px;
+  height: 2.0833333333in;
   display: flex;
   align-items: center;
   justify-content: center;
   text-align: center;
 }
 #powerContainer .mosabikaShakkhi {
-  gap: 30px;
+  gap: 0.3125in;
 }
 
 #powerContainer .mosabikaShakkhi .shakkhi {
