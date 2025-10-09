@@ -1,8 +1,14 @@
+@font-face {
+  font-family: "SutonnyMJ";
+  src: url("/fonts/SutonnyMJ\ Regular.ttf");
+}
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
   font-family: "Noto Sans Bengali", sans-serif;
+  /* font-family: "SutonnyMJ", "Noto Sans Bengali", sans-serif; */
 }
 body {
   background-color: gray;
